@@ -1,0 +1,122 @@
+{
+  "seed": 42,
+  "expected": 970,
+  "limit": 0,
+  "initial": 100,
+  "groups": 8,
+  "k_task": 20,
+  "k_op": 4,
+  "first_id": 1,
+  "max_points": 0,
+  "desc_count": 4096,
+  "fractions": [
+    0.6,
+    0.1,
+    0.05,
+    0.05,
+    0.05,
+    0.15
+  ],
+  "grid": [
+    64,
+    24,
+    12
+  ],
+  "modes": [
+    5,
+    3,
+    2
+  ],
+  "mask_radius": 0.8,
+  "q_scale": [
+    0.15,
+    0.15,
+    0.15,
+    300.0,
+    611.0
+  ],
+  "rho": 1000.0,
+  "mu": 0.001,
+  "diffusivity": 1.5e-09,
+  "c_in": 611.0,
+  "c_m": 672.1,
+  "op_width": 128,
+  "op_depth": 4,
+  "res_width": 100,
+  "res_depth": 3,
+  "graph_width": 64,
+  "heads": 4,
+  "temperature": 1.0,
+  "retention": 0.3,
+  "adaptive": false,
+  "eta_min": 0.15,
+  "eta_max": 0.5,
+  "complexity_weight": 0.5,
+  "density_scale": 0.05,
+  "concentration": 0.8,
+  "variation_weight": 0.5,
+  "batch": 1024,
+  "interior_batch": 512,
+  "boundary_batch": 128,
+  "eval_batch": 8192,
+  "op_steps": 20000,
+  "adapt_steps": 20000,
+  "cons_steps": 500,
+  "graph_epochs": 100,
+  "refresh_epochs": 5,
+  "op_lr": 0.001,
+  "res_lr": 0.001,
+  "cons_lr": 0.0001,
+  "graph_lr": 0.0003,
+  "initial_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "adapt_weights": [
+    1.0,
+    1.0,
+    1.0,
+    0.001
+  ],
+  "cons_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "new_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "replay_weight": 0.5,
+  "drift_weight": 0.001,
+  "graph_weights": [
+    1.0,
+    1.0,
+    1e-06
+  ],
+  "cost_weight": 0.01,
+  "gate_grid": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "delta_op": 0.0001,
+  "eps_task": 0.002,
+  "eps_history": 0.002,
+  "replay_size": 8,
+  "history_size": 4,
+  "historical_probes": 1,
+  "interval": 25,
+  "tau_distance": 0.01,
+  "tau_error": 0.15,
+  "tau_seconds": 1800.0,
+  "new_min": 5,
+  "tau_group": 0.02,
+  "tau_mean": 0.12,
+  "tau_max": 0.2,
+  "lru_tasks": 40,
+  "log_every": 500
+}
