@@ -1,9 +1,0 @@
-{
-  "limit": 6, "initial": 4, "groups": 2, "k_task": 2, "k_op": 2,
-  "max_points": 16000, "desc_count": 512, "grid": [24, 12, 8], "modes": [3, 2, 1],
-  "op_width": 24, "op_depth": 2, "res_width": 16, "res_depth": 2,
-  "graph_width": 16, "heads": 2, "op_steps": 4, "adapt_steps": 2,
-  "cons_steps": 1, "graph_epochs": 2, "refresh_epochs": 1, "gate_grid": [0.5, 1.0],
-  "batch": 48, "interior_batch": 12, "boundary_batch": 12, "eval_batch": 4096,
-  "interval": 2, "new_min": 2, "lru_tasks": 6
-}
